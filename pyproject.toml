@@ -1,0 +1,11 @@
+[project]
+name = "customer-churn-predictor"
+version = "0.2.0"
+description = "End-to-end churn model on the IBM Telco dataset: features, CV model selection, evaluation, drift checks."
+requires-python = ">=3.10"
+
+[tool.ruff]
+line-length = 130
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

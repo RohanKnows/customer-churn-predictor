@@ -1,0 +1,101 @@
+{
+  "best_model": "logistic_regression",
+  "cv": {
+    "logistic_regression": {
+      "roc_auc": 0.8467687653376279,
+      "pr_auc": 0.6581272963661431,
+      "threshold": 0.59,
+      "precision": 0.571957671957672,
+      "recall": 0.7230769230769231,
+      "f1": 0.6387001477104874,
+      "capture_top20": 0.51438127090301,
+      "lift_top20": 2.57190635451505,
+      "base_rate": 0.2653532126375577
+    },
+    "random_forest": {
+      "roc_auc": 0.8444513038145189,
+      "pr_auc": 0.6519578168948525,
+      "threshold": 0.6,
+      "precision": 0.6101800124146493,
+      "recall": 0.6575250836120401,
+      "f1": 0.6329684481648422,
+      "capture_top20": 0.5043478260869565,
+      "lift_top20": 2.5217391304347823,
+      "base_rate": 0.2653532126375577
+    },
+    "hist_gradient_boosting": {
+      "roc_auc": 0.8374079338311404,
+      "pr_auc": 0.6433754965882023,
+      "threshold": 0.5499999999999999,
+      "precision": 0.5669500531349628,
+      "recall": 0.7137123745819398,
+      "f1": 0.6319218241042345,
+      "capture_top20": 0.49297658862876254,
+      "lift_top20": 2.4648829431438126,
+      "base_rate": 0.2653532126375577
+    }
+  },
+  "test": {
+    "roc_auc": 0.845214291250097,
+    "pr_auc": 0.652643627987078,
+    "threshold": 0.59,
+    "precision": 0.5544147843942505,
+    "recall": 0.7219251336898396,
+    "f1": 0.627177700348432,
+    "capture_top20": 0.5026737967914439,
+    "lift_top20": 2.513368983957219,
+    "base_rate": 0.2654364797728886
+  },
+  "test_size": 1409,
+  "drift": [
+    {
+      "feature": "MonthlyCharges",
+      "psi": 0.0125,
+      "status": "stable"
+    },
+    {
+      "feature": "TotalCharges",
+      "psi": 0.0076,
+      "status": "stable"
+    },
+    {
+      "feature": "tenure",
+      "psi": 0.0067,
+      "status": "stable"
+    }
+  ],
+  "top_drivers": [
+    {
+      "feature": "tenure",
+      "auc_drop": 0.1979
+    },
+    {
+      "feature": "Contract",
+      "auc_drop": 0.0425
+    },
+    {
+      "feature": "InternetService",
+      "auc_drop": 0.0303
+    },
+    {
+      "feature": "TotalCharges",
+      "auc_drop": 0.0257
+    },
+    {
+      "feature": "MonthlyCharges",
+      "auc_drop": 0.0239
+    },
+    {
+      "feature": "StreamingMovies",
+      "auc_drop": 0.0033
+    },
+    {
+      "feature": "MultipleLines",
+      "auc_drop": 0.0033
+    },
+    {
+      "feature": "PaymentMethod",
+      "auc_drop": 0.0029
+    }
+  ]
+}
