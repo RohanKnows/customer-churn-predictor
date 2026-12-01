@@ -90,7 +90,8 @@ def main() -> dict:
     if mlflow:
         with mlflow.start_run(run_name=f"final-{best}"):
             mlflow.log_metrics({f"test_{k}": v for k, v in test.items()})
-            mlflow.sklearn.log_model(pipe, "model")
+            mlflow.log_artifact(str(MODELS_DIR / "churn_model.joblib"))
+            mlflow.log_artifact(str(REPORTS_DIR / "metrics.md"))
     print(to_markdown(summary))
     return summary
 
